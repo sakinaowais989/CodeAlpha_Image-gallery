@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Image Gallery</h1>
+            <p class="subtitle">Click images to view in lightbox</p>
+        </header>
+
+        <div class="controls">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="city">City</button>
+                <button class="filter-btn" data-filter="animals">Animals</button>
+            </div>
+            
+            <div class="add-image-container">
+                <input type="text" class="add-image-input" placeholder="Image URL...">
+                <button class="add-btn"><i class="fas fa-plus"></i> Add</button>
+            </div>
+        </div>
+
+        <div class="gallery">
+            <!-- Images loaded by JavaScript -->
+        </div>
+
+        <div class="navigation">
+            <button class="nav-btn prev-btn" disabled>
+                <i class="fas fa-chevron-left"></i> <span class="btn-text">Previous</span>
+            </button>
+            <div class="page-info">Page <span id="current-page">1</span> of <span id="total-pages">1</span></div>
+            <button class="nav-btn next-btn">
+                <span class="btn-text">Next</span> <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <!-- Lightbox -->
+        <div class="lightbox">
+            <div class="lightbox-content">
+                <span class="lightbox-close">&times;</span>
+                <div class="lightbox-nav">
+                    <button class="lightbox-btn prev-lightbox-btn"><i class="fas fa-chevron-left"></i></button>
+                    <button class="lightbox-btn next-lightbox-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <img class="lightbox-img" src="" alt="Lightbox Image">
+                <div class="lightbox-info">
+                    <span class="lightbox-title"></span> - <span class="lightbox-category"></span>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Image Gallery &copy; 2023</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
